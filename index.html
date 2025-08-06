@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>NYTimes Article Search</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>NYTimes Article Search</h1>
+    <!-- Search input for topic -->
+    <input type="text" id="searchInput" placeholder="Enter topic (e.g., technology)" />
+    <button id="searchBtn" onclick="searchArticles()">Search</button>
+    <div id="loading" style="display:none;">Loading articles...</div>
+    <div id="articles"></div>
+  </div>
+
+  <footer>
+    <!-- Attribution to NYTimes API documentation -->
+    <p>
+      Data provided by <a href="https://developer.nytimes.com/docs/articlesearch-product/1/overview" target="_blank" rel="noopener noreferrer">NYTimes Article Search API</a>
+    </p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
